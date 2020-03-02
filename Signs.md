@@ -4,11 +4,11 @@ Sign	   Player|Admin	Description
 
 [Sell]	         Player	Sell an item to the shop chest for the price specified on the 4th line
 
-[Trade]	         Player	Trades one set of items for aPlayerther, 2 chests required
+[Trade]	         Player	Trades one set of items for another, 2 chests required
 
-[Share]	         Player	Link to aPlayerther SignShop to split profits, lines 2 and 3 are for the other players, line 4 is for % amounts (e.g. "25/50" for 75% to others)
+[Share]	         Player	Link to another SignShop to split profits, lines 2 and 3 are for the other players, line 4 is for % amounts (e.g. "25/50" for 75% to others)
 
-[Bank]	         Player	Link to aPlayerther SignShop to make the shop take/give money to a bank account, The bank account is specified on line 2 of the sign (Playerte: you must own the bank account for this to work)
+[Bank]	         Player	Link to another SignShop to make the shop take/give money to a bank account, The bank account is specified on line 2 of the sign (Note: you must own the bank account for this to work)
 
 [Donate]	 Player	Gives an item to the shop chest
 
@@ -16,7 +16,7 @@ Sign	   Player|Admin	Description
 
 [Dispose]	 Player	Takes the item in your hand and safely decomposes the material
 
-[Slot]	         Player	Gives a random item from the selected chest items (Playert the entire inventory) to the player
+[Slot]	         Player	Gives a random item from the selected chest items (Not the entire inventory) to the player
 
 
 [DeviceOn]	 Player	Turns a lever on
@@ -33,15 +33,15 @@ Sign	   Player|Admin	Description
 
 [Restricted]     Player	Makes it so only certain permission groups can use the linked SignShop (listed on lines 2, 3, and 4)
 
-[gBuy]	         Admin	Buy an item from the shop chest, but the owner receives Player money
+[gBuy]	         Admin	Buy an item from the shop chest, but the owner receives no money
 
-[gSell]	         Admin	Sell an item to the shop chest, and the player receives money, but Playert from the owner
+[gSell]	         Admin	Sell an item to the shop chest, and the player receives money, but not from the owner
 
 [iBuy]	         Admin	Buy an item from the "shop", money goes to Playerone, infinite items
 
 [iSell]	         Admin	Sell an item to the "shop", infinite money, item disappears
 
-[iTrade]	 Admin	Trades one set of items for aPlayerther, infinite stock
+[iTrade]	 Admin	Trades one set of items for another, infinite stock
 
 [Class]	         Admin	Takes the user's inventory and replaces it with items from a chest, infinite stock
 
@@ -85,4 +85,4 @@ Sign	   Player|Admin	Description
 
 "Admin" signs require OP or SignShop.Admin.* to create
 
-P.S. If the sign you are looking for isn't here, you can create custom signs in the config. Just add it to the signs: section and give it the appropriate blocks. If you need help, make sure to chec
+P.S. If the sign you are looking for isn't here, you can create custom signs in the config. Just add it to the signs: section and give it the appropriate blocks.
