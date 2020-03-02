@@ -16,6 +16,7 @@ Basic Features
 * Localization support (if you would like your native language to be supported, help us translate our config! More information on this page.)
 * Supports books (sqlite is required and will be downloaded automatically)
 * Supports custom potions, fireworks, and lores
+
 Advanced Features
 * Can set up signs to run commands in console
 * Can run commands as if the buyer typed the command themselves (use "runCommand{asUser}" block in the config. NOTE: "*" permission nodes must be supported by your permission plugin for this feature)
