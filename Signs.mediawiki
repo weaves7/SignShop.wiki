@@ -1,10 +1,16 @@
 Sign	       Admin	Description
+
 [Buy]	         No	Buy an item from the shop chest for the price specified on the 4th line
+
 [Sell]	         No	Sell an item to the shop chest for the price specified on the 4th line
+
 [Trade]	         No	Trades one set of items for another, 2 chests required
+
 [Share]	         No	Link to another SignShop to split profits, lines 2 and 3 are for the other players, line 4 is for % 
 amounts (e.g. "25/50" for 75% to others)
+
 [Bank]	         No	Link to another SignShop to make the shop take/give money to a bank account, The bank account is specified on line 2 of the sign (Note: you must own the bank account for this to work)
+
 [Donate]	 No	Gives an item to the shop chest
 [DonateHand]     No	Donates the item in your hand to the shop chest
 [Dispose]	 No	Takes the item in your hand and safely decomposes the material
