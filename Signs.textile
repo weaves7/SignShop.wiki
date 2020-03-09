@@ -37,7 +37,7 @@ Sign	   Player|Admin	Description
 
 [gSell]	         Admin	Sell an item to the shop chest, and the player receives money, but not from the owner
 
-[iBuy]	         Admin	Buy an item from the "shop", money goes to Playerone, infinite items
+[iBuy]	         Admin	Buy an item from the "shop", money goes to noone, infinite items
 
 [iSell]	         Admin	Sell an item to the "shop", infinite money, item disappears
 
